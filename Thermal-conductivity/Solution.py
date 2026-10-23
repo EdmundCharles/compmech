@@ -2,8 +2,8 @@ import numpy as np
 from Solver import explicit, implicit
 import matplotlib.pyplot as plt
 #Parameters, BC and IC
-# phi = lambda x: 2*x*(x + 0.2) + 0.4
-phi = lambda x: 0.5*np.sin(10*x)
+phi = lambda x: 2*x*(x + 0.2) + 0.4
+# phi = lambda x: 0.5*np.sin(x)   
 psi_0 = lambda t: 2*t + 0.4
 psi_l = lambda t: 1.36
 

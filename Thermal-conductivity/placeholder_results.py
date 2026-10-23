@@ -25,7 +25,7 @@ T_implicit = res_imp[2] if isinstance(res_imp, tuple) else res_imp
 # 1. Буфер для явной схемы
 pd.DataFrame(T_explicit).to_clipboard(excel=True, index=False, header=False)
 print("1/2: Таблица ЯВНОЙ схемы скопирована в буфер.")
-print("     Встань в Excel на ячейку D4 и нажми Cmd+V (Ctrl+V).")
+print("     В Excel нажми Cmd+V")
 
 # 2. Пауза перед вторым шагом
 input(
@@ -35,4 +35,4 @@ input(
 # 3. Буфер для неявной схемы
 pd.DataFrame(T_implicit).to_clipboard(excel=True, index=False, header=False)
 print("2/2: Таблица НЕЯВНОЙ схемы скопирована в буфер.")
-print("     Встань в Excel на ячейку D18 и нажми Cmd+V (Ctrl+V).")
+print("     В Excel нажми Cmd+V")
